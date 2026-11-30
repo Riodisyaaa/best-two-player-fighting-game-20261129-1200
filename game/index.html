@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember vs Tide — Clash of the Two Currents</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage-wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="help">Two players, one keyboard. P1: A/D move, W jump, S block, F punch, G kick, H special.
+  P2: arrow keys, comma punch, period kick, slash special. Click or press any key to fight. M mutes.</p>
+</main>
+<script type="module">
+import { boot } from './js/game.js';
+boot();
+</script>
+</body>
+</html>

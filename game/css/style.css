@@ -1,0 +1,35 @@
+/* style.css — page chrome around the game canvas. The game itself is drawn
+   on the canvas; this file only centres it and styles the help line. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #160a2e;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#stage-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #2b1a4e;
+  border: 3px solid #ffd23e;
+  border-radius: 6px;
+  box-sizing: border-box;
+  image-rendering: auto;
+}
+
+#help {
+  color: #ffe9a8;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  margin: 10px 0 0;
+}
